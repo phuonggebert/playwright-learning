@@ -1,0 +1,124 @@
+let password="123456";
+if(password.length>=7)
+{console.log('Pass');
+}
+else
+{console.log('Fail');
+}
+////
+let age=20;
+let hasTicket=true;
+let duocVao=age>=18 && hasTicket;
+if(duocVao)
+{console.log('cho phep vao xem phim');
+}
+/////
+let successMessage="dang nhap thanh cong";
+if (successMessage === "dang nhap thanh cong!")
+{console.log('thanh cong');
+}
+else {console.log('dang nhap that bai');
+}
+/////
+let score=95;
+let result;
+if(score>=50 && score<90)
+{result="Dau";
+}
+else if(score>90)
+{result="XS";
+}
+console.log(result);
+
+///
+let statusCode=404;
+if(statusCode===200)
+{console.log('API hoat dong');
+}
+else if(statusCode===400)
+{console.log('Bad request');
+}
+else if(statusCode===404)
+{console.log('Page Not Found');
+}
+else
+{console.log('Server timeout');
+}
+
+//toan tu 3 ngoi: loi viet tat cua if else
+// let bien=dieu kien ? gia tri dung: gia tri sai
+
+let phuong=47;
+let trungNien=phuong>=47? "Trung nien roi":"co the da gia hoac con tre";
+console.log(trungNien);
+let isSaving=true;
+let buttonText=isSaving?"dang luu":"luu"
+console.log(buttonText);
+
+let result1=score>=90?"XS":score>=50?"Dau":"Teo";
+console.log(result1);
+////
+let failedTest=2;
+let suiteTest;
+if (failedTest===0)
+{suiteTest="Pass";
+}
+else if(failedTest>=2)
+{suiteTest="Warning";
+}
+else {suiteTest="Fail";
+}
+console.log(suiteTest);
+////
+let age3=18;
+if(age3){console.log('Dieu kien dung');
+}
+console.log(typeof age3);
+
+if("0")
+{console.log('Co chay vao day hay khong voi string 0');
+}
+if(0)
+{console.log('Co chay vao day hay khong');
+}
+///
+let soLuong="0";
+if(Number(soLuong)>0)
+{console.log('Co san pham');
+}
+else{console.log('Het hang');
+}
+////
+let userName="     ";
+if (userName.trim())
+{console.log('Da nhap username');
+}
+else{console.log('Chua nhap username');
+}
+////Object Array
+let role="admin";
+switch(role)
+{case "admin":
+    console.log('Role la admin');
+    break;
+case "editor":
+        console.log('cap quyen chinh sua');
+        break;
+default: 
+console.log('Loi role khong hop le');
+}
+//// switch.. case true false
+let isVip=false;
+switch (isVip)
+{case true:
+    console.log('VIP');
+    break;
+case false:
+    console.log('BT');
+    break;
+}
+
+
+
+
+
